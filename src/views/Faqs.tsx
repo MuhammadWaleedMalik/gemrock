@@ -121,11 +121,11 @@ const Faqs: React.FC = () => {
           <p className="text-gray-600">
             If you have any further questions, please contact us at{' '}
             <a
-              href="mailto:support@tithe.ly"
+              href="mailto:certdiamondbtq@info.com"
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >
-              support@info.com
+              certdiamondbtq@info.com
             </a>
           </p>
         </div>

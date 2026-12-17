@@ -1,10 +1,10 @@
 import { WebsiteInfo } from '../../types';
 
 export const websiteInfo: WebsiteInfo = {
-  name: "Gemrock",
+  name: "certdiamondbtq.com",
   slogan: "Your AI-Powered Global Tax & Royalty Data Command Center",
   logo: "/images/assests/logo.png",
-  favicon: "/images/assests/logo.png",
+  favicon: '/certdiamondbtq.png',
   linkedin: "d",
   instagram: "d",
   mail: "experts@gmail.com",

@@ -33,10 +33,10 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
       // Simulate API call
       await new Promise(resolve => setTimeout(resolve, 1000));
 
-      const adminEmail = import.meta.env.VITE_ADMIN_EMAIL || 'admin@gmail.com';
-      const adminPassword = import.meta.env.VITE_ADMIN_PASSWORD || '123456';
-      const superAdminEmail = import.meta.env.VITE_SUPER_ADMIN_EMAIL || 'superadmin@gmail.com';
-      const superAdminPassword = import.meta.env.VITE_SUPER_ADMIN_PASSWORD || 'superpassword123';
+      const adminEmail = process.env.SITE_ADMIN_EMAIL || 'admin@gmail.com';
+      const adminPassword = process.env.SITE_ADMIN_PASSWORD || '123456';
+      const superAdminEmail = process.env.SITE_SUPER_ADMIN_EMAIL || 'superadmin@gmail.com';
+      const superAdminPassword = process.env.SITE_SUPER_ADMIN_PASSWORD || 'superpassword123';
 
       const isSuperAdmin = email === superAdminEmail && password === superAdminPassword;
       const isAdmin = (email === adminEmail && password === adminPassword) || isSuperAdmin;

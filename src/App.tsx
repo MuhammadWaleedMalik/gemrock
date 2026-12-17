@@ -6,32 +6,32 @@ import { Toaster } from 'react-hot-toast';
 import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
-import Home from './pages/Home';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Privacy from './pages/Privacy';
-import Blog from './pages/Blog';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
+import Home from './views/Home';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Privacy from './views/Privacy';
+import Blog from './views/Blog';
+import Cookies from './views/Cookies';
+import Terms from './views/Terms';
 
-import FAQs from './pages/Faqs';
+import FAQs from './views/Faqs';
 
 
-import Join from './pages/Services/JoinChurches';
-import Donate from './pages/Services/Donate';
-import Pledges from './pages/Services/Pledges';
-import ManageEvents from './pages/Services/ManageEvents';
-import Pricing from './pages/Pricing';
-import Findings from './pages/Findings';
-import ProductDetail from './pages/ProductDetail';
-import Jewellery from './pages/Jewellery';
-import BeadStrings from './pages/BeadStrings';
-import PearlStrings from './pages/PearlStrings';
-import Beads from './pages/Beads';
-import Rocks from './pages/Rocks';
-import Birthstones from './pages/BirthStones';
-import Checkout from './pages/Checkout';
+import Join from './views/Services/JoinChurches';
+import Donate from './views/Services/Donate';
+import Pledges from './views/Services/Pledges';
+import ManageEvents from './views/Services/ManageEvents';
+import Pricing from './views/Pricing';
+import Findings from './views/Findings';
+import ProductDetail from './views/ProductDetail';
+import Jewellery from './views/Jewellery';
+import BeadStrings from './views/BeadStrings';
+import PearlStrings from './views/PearlStrings';
+import Beads from './views/Beads';
+import Rocks from './views/Rocks';
+import Birthstones from './views/BirthStones';
+import Checkout from './views/Checkout';
 import AdminApp from './admin/App';
 
 

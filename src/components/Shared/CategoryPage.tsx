@@ -3,7 +3,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Finding, BlogPost, PaginationProps } from '../../types/findings';
-import { getProductsByCategory } from '../../pages/data/products';
+import { getProductsByCategory } from '../../views/data/products';
 
 interface CategoryPageProps {
   category: string;
